@@ -1,12 +1,10 @@
 ## SV_WELCOME
 
+Sends a welcome message to the client, containing most of the game state.
+
 ### Syntax
 
 `SV_WELCOME (nClients: int) (SV_MAPCHANGE) (SV_TIMEUP) (SV_ITEMLIST) (SV_SETTEAM) (SV_FORCEDEATH) (SV_RESUME) (... SVINITCLIENT) (SV_SERVERMODE)`
-
-### Description
-
-Sends a welcome message to the client, containing most of the game state.
 
 ### Parameters
 
@@ -20,13 +18,11 @@ Contains one `SV_INITCLIENT` message per connected client (excluding client to b
 
 ## SV_MAPCHANGE
 
+Notifies the client of a map change.
+
 ### Syntax
 
 `SV_MAPCHANGE (mapname: string) (gamemode: int) (mapbuffer.available(): int) (mapbuffer.revision: int)`
-
-### Description
-
-Notifies the client of a map change.
 
 ### Parameters
 
@@ -39,13 +35,11 @@ Notifies the client of a map change.
 
 ## SV_TIMEUP
 
+Notifies the client of elapsed game time and game time limit.
+
 ### Syntax
 
 `SV_TIMEUP (gamemillis: int) (gamelimit: int)`
-
-### Description
-
-Notifies the client of elapsed game time and game time limit.
 
 ### Parameters
 
@@ -55,13 +49,11 @@ Notifies the client of elapsed game time and game time limit.
 
 ## SV_ITEMLIST
 
+Sends a list of items (pickups) that are on the map, as well as CTF flags.
+
 ### Syntax
 
 `SV_ITEMLIST (items: ??) 0xff`
-
-### Description
-
-Sends a list of items (pickups) that are on the map, as well as CTF flags.
 
 ### Parameters
 
@@ -70,13 +62,11 @@ Sends a list of items (pickups) that are on the map, as well as CTF flags.
 
 ## SV_SETTEAM
 
+Forces a client identified by `cn` to given team.
+
 ### Syntax
 
 `SV_SETTEAM (cn: int) (team: int)`
-
-### Description
-
-Forces a client identified by `cn` to given team.
 
 ### Parameters
 
@@ -86,13 +76,11 @@ Forces a client identified by `cn` to given team.
 
 ## SV_FORCEDEATH
 
+Kills player `cn`.
+
 ### Syntax
 
 `SV_FORCEDEATH (cn)`
-
-### Description
-
-Kills player `cn`
 
 ### Paramteres
 
@@ -122,7 +110,7 @@ Kills player `cn`
 ```
 
 ## SV_INITCLIENT
-
+```
   2, // SV_INITCLIENT
     0, // cn
     99,101,100,0, // client name (ced)
@@ -130,7 +118,7 @@ Kills player `cn`
     0, // c.skin[TEAM_RVSF]
     0, // c.team
     0x81, 111, 222, 123, 0, // ip address (111.222.123.84)
-
+```
 ## SV_SERVERMODE
 
 ```cpp
@@ -139,13 +127,11 @@ int servermode = (autoteam ? AT_ENABLED : AT_DISABLED) | ((mastermode & MM_MASK)
 
 ## SV_TEXT
 
+Sends a text message.
+
 ### Syntax
 
 `SV_TEXT (message: string)`
-
-### Description
-
-Sends a text message.
 
 ### Notes
 
