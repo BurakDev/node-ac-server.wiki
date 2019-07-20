@@ -8,7 +8,7 @@ Sends a welcome message to the client, containing most of the game state.
 
 ### Parameters
 
-nClients: number of connected clients (including client to be welcomed)
+* nClients: number of connected clients (including client to be welcomed)
 
 ### Notes
 
@@ -26,10 +26,10 @@ Notifies the client of a map change.
 
 ### Parameters
 
-`mapname`: The map name as string (ex.: `'ac_douze'`)
-`gamemode`: The GameMode (ex.: `10` (`GameMode.OSOK`))
-`mapbuffer.available`: ?? (ex.: was 0 for ac_douze)
-`mapbufer.revision`: probably map revision (ex.: was 0 for ac_douze; maybe 0 for official maps?)
+* `mapname`: The map name as string (ex.: `'ac_douze'`)
+* `gamemode`: The GameMode (ex.: `10` (`GameMode.OSOK`))
+* `mapbuffer.available`: ?? (ex.: was 0 for ac_douze)
+* `mapbufer.revision`: probably map revision (ex.: was 0 for ac_douze; maybe 0 for official maps?)
 
 
 
@@ -43,8 +43,8 @@ Notifies the client of elapsed game time and game time limit.
 
 ### Parameters
 
-`gamemillis`: time elapsed since game start in ms (usually 32bit int)
-`gamelimit`: game time limit in ms (usually 32bit int)
+* `gamemillis`: time elapsed since game start in ms (usually 32bit int)
+* `gamelimit`: game time limit in ms (usually 32bit int)
 
 
 ## SV_ITEMLIST
@@ -57,7 +57,7 @@ Sends a list of items (pickups) that are on the map, as well as CTF flags.
 
 ### Parameters
 
-`items`: unknown
+* `items`: unknown
 
 
 ## SV_SETTEAM
@@ -70,8 +70,8 @@ Forces a client identified by `cn` to given team.
 
 ### Parameters
 
-`cn`: The client to force to another team
-`team`: The team to force the client to
+* `cn`: The client to force to another team
+* `team`: The team to force the client to
 
 
 ## SV_FORCEDEATH
@@ -84,7 +84,7 @@ Kills player `cn`.
 
 ### Paramteres
 
-`cn`: The player to kill
+* `cn`: The player to kill
 
 
 ## SV_RESUME
