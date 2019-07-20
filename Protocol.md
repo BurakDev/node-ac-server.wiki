@@ -4,7 +4,7 @@ Sends a welcome message to the client, containing most of the game state.
 
 ### Syntax
 
-`SV_WELCOME (nClients: int) ([SV_MAPCHANGE](#sv_mapchange)) (SV_TIMEUP) (SV_ITEMLIST) (SV_SETTEAM) (SV_FORCEDEATH) (SV_RESUME) (... SVINITCLIENT) (SV_SERVERMODE)`
+`SV_WELCOME (nClients: int) (SV_MAPCHANGE) (SV_TIMEUP) (SV_ITEMLIST) (SV_SETTEAM) (SV_FORCEDEATH) (SV_RESUME) (... SVINITCLIENT) (SV_SERVERMODE)`
 
 ### Parameters
 
