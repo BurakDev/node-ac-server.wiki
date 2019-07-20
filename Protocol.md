@@ -8,7 +8,7 @@ Sends a welcome message to the client, containing most of the game state.
 
 ### Parameters
 
-* nClients: number of connected clients (including client to be welcomed)
+* `nClients`: number of connected clients (including client to be welcomed)
 
 ### Notes
 
@@ -89,6 +89,8 @@ Kills player `cn`.
 
 ## SV_RESUME
 
+Notifies client of other clients' game states.
+
 ```
     37, // SV_RESUME
     // for each other client:
@@ -109,7 +111,8 @@ Kills player `cn`.
     255, // 255 === -1, marks end of SV_RESUME
 ```
 
-## SV_INITCLIENT
+## SV_INITCLIENT 
+
 ```
   2, // SV_INITCLIENT
     0, // cn
@@ -120,6 +123,15 @@ Kills player `cn`.
     0x81, 111, 222, 123, 0, // ip address (111.222.123.84)
 ```
 ## SV_SERVERMODE
+
+Notifies clients of the server mode.
+(What is the server mode?)
+
+### Syntax
+
+`SV_SERVERMODE (servermode: int)`
+
+### Parameters
 
 ```cpp
 int servermode = (autoteam ? AT_ENABLED : AT_DISABLED) | ((mastermode & MM_MASK) << 2) | (matchteamsize << 4)
